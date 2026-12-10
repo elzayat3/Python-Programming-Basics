@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "2-Control flow & Branching.md",
+                "file": "4-Python collections.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2-Control flow & Branching"
+              "title": "4-Python collections"
             }
           }
         ],
@@ -205,17 +205,19 @@
   },
   "active": "5a497a70d0c651e4",
   "lastOpenFiles": [
-    "Attachments/Pasted image 20261210160124.png",
-    "Attachments/Pasted image 20261210155938.png",
-    "Attachments/Pasted image 20261210155924.png",
-    "Attachments/Pasted image 20261210155912.png",
-    "Attachments/Pasted image 20261210155907.png",
-    "Attachments/Pasted image 20261210155902.png",
-    "Attachments/Pasted image 20261210155850.png",
-    "Attachments/Pasted image 20261210155839.png",
-    "Attachments/Pasted image 20261210155833.png",
-    "Attachments/Pasted image 20261210155826.png",
-    "Attachments/Pasted image 20261210155813.png",
+    "Attachments/Pasted image 20261210181027.png",
+    "Attachments/Pasted image 20261210181019.png",
+    "Attachments/Pasted image 20261210181008.png",
+    "Attachments/Pasted image 20261210180959.png",
+    "Attachments/Pasted image 20261210180951.png",
+    "Attachments/Pasted image 20261210180942.png",
+    "Attachments/Pasted image 20261210180922.png",
+    "Attachments/Pasted image 20261210180907.png",
+    "Attachments/Pasted image 20261210174308.png",
+    "Attachments/Pasted image 20261210174254.png",
+    "Attachments/Pasted image 20261210174242.png",
+    "4-Python collections.md",
+    "3-Functions.md",
     "2-Control flow & Branching.md",
     "1-Python General Syntax.md",
     "Untitled",
